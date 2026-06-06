@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "html": "<htm>\n  <h1 style=\"color: green; font-size: 30px; background-color:blue;\ntext-align:center\">визитка о себе</h1>\n <h2 style=\"color: green; font-size: 30px; background-color:aqua;\ntext-align:center\">меня зовут Степан Черкасов</h2>\n   <h2 style=\"color: fuchsia; font-size: 30px; background-color:olive;\ntext-align:center\">я люблю смотреть фильмы,мультфильмы,мульики,сериалы и так далее, а ещё я люблю гулять с друзьями</h2>\n  <h2 style=\"color: yellow; font-size: 30px; background-color:aqua;\ntext-align:center\">мне нравица сериал отель хазбин вот сылка</h2>\n  <p><a href= \"https://yandex.ru/video/preview/1908021271989518085\">кликни</a>отель хазбин кликни</p>\n  <p>вот персонажи из этого сериала </p>\n  <img src=\"assets/алостор.jpg\" alt=\"это алостор мой любимик\" width=\"200px\" height=\"333px\">\n  <img src=\"assets/энджел.webp\" alt=\"это эджел даст\" width=\"200px\" height=\"333px\">\n  <img src=\"assets/чарли.jpg\" alt=\"это чарли\" width=\"200px\" height=\"333px\">\n  \n  </htm>",
+  "css": "",
+  "js": "",
+  "exportedAt": "2026-05-30T13:44:53.789Z"
+}
